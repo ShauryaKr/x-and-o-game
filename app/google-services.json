@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1092492950450",
+    "project_id": "xs-and-os-567f9",
+    "storage_bucket": "xs-and-os-567f9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092492950450:android:c096419d7301b68d7682ab",
+        "android_client_info": {
+          "package_name": "com.mechdroid.xsandos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1092492950450-1s8ulqqhogm9m399b94lbe21tllam9dl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mechdroid.xsandos",
+            "certificate_hash": "6319fc79b0ef74b3fc0c5cf5107492da25f99c2b"
+          }
+        },
+        {
+          "client_id": "1092492950450-afromv52fahj3vjht3bsvni3d22pctoi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9Yv6-IHT8aWTtFleliJOV4ELN9SlPfmA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1092492950450-afromv52fahj3vjht3bsvni3d22pctoi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
